@@ -1,0 +1,20 @@
+body{
+    background: #f4f6f9;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.card{
+    border-radius: 15px;
+}
+
+.card-header{
+    border-radius: 15px 15px 0 0 !important;
+}
+
+table{
+    background: white;
+}
+
+.btn{
+    border-radius: 10px;
+}
